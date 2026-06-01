@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafael Ribeiro Pelentir - Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Cabeçalho Fixo -->
+        <header class="header">
+            <h1 class="name">Rafael Ribeiro Pelentir</h1>
+            <h2 class="title">Técnico em Desenvolvimento de Sistemas</h2>
+            <p class="subtitle">Estudante & Desenvolvedor React Native</p>
+        </header>
+
+        <!-- Menu de Navegação por Abas -->
+        <nav class="nav-bar">
+            <button class="nav-button active" data-tab="perfil">PERFIL</button>
+            <button class="nav-button" data-tab="habilidades">HABILIDADES</button>
+            <button class="nav-button" data-tab="contato">CONTATO</button>
+        </nav>
+
+        <!-- Conteúdo Dinâmico -->
+        <main class="content-container">
+            
+            <!-- ABA: PERFIL -->
+            <section id="perfil" class="card tab-content active">
+                <h3 class="section-title">🎯 Objetivo Profissional</h3>
+                <p class="paragraph">
+                    Busco uma oportunidade para crescer meu currículo e evoluir profissionalmente. 
+                    Meu foco é aprender e me aprimorar continuamente, entregando o meu melhor para 
+                    ajudar a empresa a atingir seus objetivos.
+                </p>
+
+                <h3 class="section-title">📚 Formação Acadêmica</h3>
+                <div class="bullet-item">
+                    <h4 class="bullet-title">Ensino Médio (3º Ano)</h4>
+                    <p class="bullet-detail">Em andamento</p>
+                </div>
+                <div class="bullet-item">
+                    <h4 class="bullet-title">Curso Técnico em Desenvolvimento de Sistemas</h4>
+                    <p class="bullet-detail">Foco em criação de softwares e aplicações</p>
+                </div>
+
+                <h3 class="section-title">🏆 Certificações e Destaques</h3>
+                <div class="highlight-card">
+                    <h4 class="highlight-title">🚀 Certificado LatinoWare</h4>
+                    <p class="paragraph">
+                        Participação e certificação qualificada no maior evento de Software Livre e 
+                        Tecnologia da América Latina.
+                    </p>
+                </div>
+            </section>
+
+            <!-- ABA: HABILIDADES -->
+            <section id="habilidades" class="card tab-content">
+                <h3 class="section-title">🛠️ Competências Técnicas</h3>
+                <p class="paragraph">Tecnologias e ferramentas que utilizo no desenvolvimento:</p>
+                
+                <div class="tag-container">
+                    <span class="tag">Expo</span>
+                    <span class="tag">React Native</span>
+                    <span class="tag">Java</span>
+                    <span class="tag">C++</span>
+                    <span class="tag">HTML</span>
+                    <span class="tag">VS Code</span>
+                    <span class="tag">GitHub</span>
+                    <span class="tag">CodeSandbox</span>
+                </div>
+
+                <h3 class="section-title">👥 Perfil Comportamental</h3>
+                <p class="paragraph">
+                    Profissional determinado, focado e com excelente adaptabilidade de escopo:
+                </p>
+                <div class="bullet-item"><p class="bullet-title">• Organizado em voos Solo</p></div>
+                <div class="bullet-item"><p class="bullet-title">• Comunicativo trabalhando em Duplas</p></div>
+                <div class="bullet-item"><p class="bullet-title">• Altamente desempenhado em Equipe</p></div>
+            </section>
+
+            <!-- ABA: CONTATO -->
+            <section id="contato" class="card tab-content">
+                <h3 class="section-title">📍 Localização</h3>
+                <p class="contact-text">🏠 Rua Argemiro de Lano, Nº 61</p>
+                <p class="contact-text">🏡 Bairro Jardim Seminário</p>
+                <p class="contact-text">🌆 Francisco Beltrão - Paraná, Brasil</p>
+
+                <h3 class="section-title">🆔 Documentação</h3>
+                <p class="contact-text">🪪 CPF: * Apagado por segurança *</p>
+
+                <h3 class="section-title">📬 Fale Comigo</h3>
+                
+                <!-- Botões de Ação Externa -->
+                <button class="whatsapp-button" id="btnWhatsapp">💬 WhatsApp: (46) 99912-6179</button>
+                <button class="email-button" id="btnEmail">📧 Enviar E-mail Profissional</button>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
